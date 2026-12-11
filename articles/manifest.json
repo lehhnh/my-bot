@@ -13,11 +13,11 @@
     "slug": "how-to-create-and-use-the-split-screen-app",
     "title": "How to Create and Use the Split Screen App",
     "url": "https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App",
-    "updated_at": "2026-12-04T20:39:54Z",
-    "hash": "27cba298e233cb1967c86b25ff479bb2",
+    "updated_at": "2026-12-10T22:25:30Z",
+    "hash": "79b0bed4432742044a811083cac94e7b",
     "file": "articles/how-to-create-and-use-the-split-screen-app.md",
-    "openai_uploaded_hash": "27cba298e233cb1967c86b25ff479bb2",
-    "openai_file_id": "file-EyD8bjEP191C9TZgs9Agn4"
+    "openai_uploaded_hash": "79b0bed4432742044a811083cac94e7b",
+    "openai_file_id": "file-AbaQ7E3SxHZUjSvUa7ocq2"
   },
   "360047275934": {
     "slug": "whitelist-optisigns-ip-addresses-ports",
@@ -811,13 +811,13 @@
   },
   "360048914673": {
     "slug": "edit-screen-what-does-each-option-do",
-    "title": "Edit Screen: What does each option do?",
-    "url": "https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do",
-    "updated_at": "2026-12-04T20:39:58Z",
-    "hash": "30f03c45a01d0c62a29f5dce15c9631d",
+    "title": "Edit Screen: What Does Each Option Do?",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do",
+    "updated_at": "2026-12-10T21:10:18Z",
+    "hash": "fd1e3a3f1f9d8879b9a627d3856c6342",
     "file": "articles/edit-screen-what-does-each-option-do.md",
-    "openai_uploaded_hash": "30f03c45a01d0c62a29f5dce15c9631d",
-    "openai_file_id": "file-52DrgENVFvoDsFvcrpGSSg"
+    "openai_uploaded_hash": "fd1e3a3f1f9d8879b9a627d3856c6342",
+    "openai_file_id": "file-Rrsub1Jee9TU1QoB5izmh2"
   },
   "12498801963027": {
     "slug": "show-offline-indicator-feature",
@@ -833,11 +833,11 @@
     "slug": "list-of-supported-cities-for-weather-wall-city-themes",
     "title": "List of Supported Cities for Weather Wall City Themes",
     "url": "https://support.optisigns.com/hc/en-us/articles/29465595849235-List-of-Supported-Cities-for-Weather-Wall-City-Themes",
-    "updated_at": "2026-09-03T16:49:43Z",
-    "hash": "e001af4fe4e64169953a9825725297f4",
+    "updated_at": "2026-12-11T17:03:14Z",
+    "hash": "284b9a256633d8efb3b11bbf03e14398",
     "file": "articles/list-of-supported-cities-for-weather-wall-city-themes.md",
-    "openai_uploaded_hash": "e001af4fe4e64169953a9825725297f4",
-    "openai_file_id": "file-XvQGjiE1i58ftwp7mcfGUA"
+    "openai_uploaded_hash": "284b9a256633d8efb3b11bbf03e14398",
+    "openai_file_id": "file-XPrPGBYNM5CzzR2EpCFnYo"
   },
   "33940834613139": {
     "slug": "what-do-i-get-with-an-optisigns-free-plan",
@@ -2948,5 +2948,35 @@
     "file": "articles/how-to-use-hdmi-other-video-input-sources-in-with-optisigns.md",
     "openai_uploaded_hash": "49779b2139560fe57ed8e86f601917a0",
     "openai_file_id": "file-GfzviuYXs6c8K1oZtyPbcX"
+  },
+  "1500002383502": {
+    "slug": "how-to-install-optisigns-as-screensaver-on-roku",
+    "title": "How to install OptiSigns as Screensaver on Roku",
+    "url": "https://support.optisigns.com/hc/en-us/articles/1500002383502-How-to-install-OptiSigns-as-Screensaver-on-Roku",
+    "updated_at": "2026-12-10T17:19:36Z",
+    "hash": "54542acd79bbc48570518f2ed56f4367",
+    "file": "articles/how-to-install-optisigns-as-screensaver-on-roku.md",
+    "openai_uploaded_hash": "54542acd79bbc48570518f2ed56f4367",
+    "openai_file_id": "file-TGqS7Ar62WH4d74EjB4cnB"
+  },
+  "360016484473": {
+    "slug": "why-does-my-screen-show-as-offline-on-the-web-portal",
+    "title": "Why Does My Screen Show as \"Offline\" on the Web Portal?",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360016484473-Why-Does-My-Screen-Show-as-Offline-on-the-Web-Portal",
+    "updated_at": "2026-12-10T16:56:50Z",
+    "hash": "7338e904b1741da4c1ed166f73ae8cca",
+    "file": "articles/why-does-my-screen-show-as-offline-on-the-web-portal.md",
+    "openai_uploaded_hash": "7338e904b1741da4c1ed166f73ae8cca",
+    "openai_file_id": "file-ByMKg9ZYKsSde4gCEHsshE"
+  },
+  "28421615261971": {
+    "slug": "roku-troubleshooting-guide",
+    "title": "Roku Troubleshooting guide",
+    "url": "https://support.optisigns.com/hc/en-us/articles/28421615261971-Roku-Troubleshooting-guide",
+    "updated_at": "2026-12-10T16:36:12Z",
+    "hash": "09e4490c02239a6469275065fc3f0946",
+    "file": "articles/roku-troubleshooting-guide.md",
+    "openai_uploaded_hash": "09e4490c02239a6469275065fc3f0946",
+    "openai_file_id": "file-J3f5GPd8G4ZDNNBuAkQfT2"
   }
 }
