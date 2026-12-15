@@ -23,11 +23,11 @@
     "slug": "whitelist-optisigns-ip-addresses-ports",
     "title": "Whitelist OptiSigns IP Addresses & Ports",
     "url": "https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports",
-    "updated_at": "2026-12-03T18:04:36Z",
-    "hash": "9007147b48098970f3d99a4f52498d80",
+    "updated_at": "2026-12-15T15:58:53Z",
+    "hash": "b7a3e4e09859934bc75514cd734c7272",
     "file": "articles/whitelist-optisigns-ip-addresses-ports.md",
-    "openai_uploaded_hash": "9007147b48098970f3d99a4f52498d80",
-    "openai_file_id": "file-V2A7fQ9penEo3PATfEzHXB"
+    "openai_uploaded_hash": "b7a3e4e09859934bc75514cd734c7272",
+    "openai_file_id": "file-KzRtWnwYtUdjqxmeXibFkt"
   },
   "360056086653": {
     "slug": "how-to-change-time-zone-on-your-fire-stick-device",
@@ -273,11 +273,11 @@
     "slug": "how-to-use-the-website-screenshot-app",
     "title": "How to Use the Website Screenshot app",
     "url": "https://support.optisigns.com/hc/en-us/articles/10259143299219-How-to-Use-the-Website-Screenshot-app",
-    "updated_at": "2026-09-08T21:51:42Z",
-    "hash": "759ee4ded2e1c9aa7e3a34818eee8ea2",
+    "updated_at": "2026-12-15T20:43:24Z",
+    "hash": "9e6519620c7ac464b0cd393f22f39922",
     "file": "articles/how-to-use-the-website-screenshot-app.md",
-    "openai_uploaded_hash": "759ee4ded2e1c9aa7e3a34818eee8ea2",
-    "openai_file_id": "file-8jkg5Mxb5zipYL4oViuBov"
+    "openai_uploaded_hash": "9e6519620c7ac464b0cd393f22f39922",
+    "openai_file_id": "file-Ms8J4FQgS1rEjp5kUU89Xb"
   },
   "360037391854": {
     "slug": "how-to-display-content-from-websites-that-require-a-login",
@@ -663,11 +663,11 @@
     "slug": "how-to-integrate-api-and-publish-api-data-via-optisync",
     "title": "How to Integrate API and Publish API Data via OptiSync",
     "url": "https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync",
-    "updated_at": "2026-12-04T20:39:37Z",
-    "hash": "01d3da3aab1f53f921aa88d4b14cc95e",
+    "updated_at": "2026-12-15T15:54:47Z",
+    "hash": "e7bf6ac1051ac1a5e0a74ae281894ccb",
     "file": "articles/how-to-integrate-api-and-publish-api-data-via-optisync.md",
-    "openai_uploaded_hash": "01d3da3aab1f53f921aa88d4b14cc95e",
-    "openai_file_id": "file-AgVc1NAfKfuXiAvqbDpiCm"
+    "openai_uploaded_hash": "e7bf6ac1051ac1a5e0a74ae281894ccb",
+    "openai_file_id": "file-LZFTAboGp3vapHc9WGVZXz"
   },
   "44669013147923": {
     "slug": "kiosk32",
@@ -1253,11 +1253,11 @@
     "slug": "external-storage-on-optisigns-devices",
     "title": "External Storage on OptiSigns Devices",
     "url": "https://support.optisigns.com/hc/en-us/articles/20153471319187-External-Storage-on-OptiSigns-Devices",
-    "updated_at": "2026-09-09T14:46:27Z",
-    "hash": "de82ede138296234dcdc3e350a17dd2e",
+    "updated_at": "2026-12-15T20:48:59Z",
+    "hash": "638339c6f6f2ab6e6fdbf92ae1dab865",
     "file": "articles/external-storage-on-optisigns-devices.md",
-    "openai_uploaded_hash": "de82ede138296234dcdc3e350a17dd2e",
-    "openai_file_id": "file-2XMqDnWW4S7WX3jQnMjf9S"
+    "openai_uploaded_hash": "638339c6f6f2ab6e6fdbf92ae1dab865",
+    "openai_file_id": "file-WgjRqSkG9njVA5Z4Pj9TTU"
   },
   "34087061669523": {
     "slug": "amazon-signage-devices-signage-sticks-and-signage-displays",
@@ -1293,11 +1293,11 @@
     "slug": "how-to-use-rss-feeds-with-optisigns",
     "title": "How to Use RSS feeds with OptiSigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/360037965133-How-to-Use-RSS-feeds-with-OptiSigns",
-    "updated_at": "2026-11-25T18:09:34Z",
-    "hash": "040446530d33ac556ca2765964fd2334",
+    "updated_at": "2026-12-15T15:54:46Z",
+    "hash": "ac1dedc1eacbac34abd2ccb536874e7d",
     "file": "articles/how-to-use-rss-feeds-with-optisigns.md",
-    "openai_uploaded_hash": "040446530d33ac556ca2765964fd2334",
-    "openai_file_id": "file-A3LngTnCzEmcr1ydAf7Yb2"
+    "openai_uploaded_hash": "ac1dedc1eacbac34abd2ccb536874e7d",
+    "openai_file_id": "file-MLXzArSTpMa5ydv5aPoiXi"
   },
   "1500006056101": {
     "slug": "multi-select-assets-in-files-assets-view",
@@ -1313,11 +1313,11 @@
     "slug": "how-to-add-a-qr-code-in-designs-using-optisigns-designer",
     "title": "How to add a QR Code in designs using OptiSigns’ Designer",
     "url": "https://support.optisigns.com/hc/en-us/articles/25127398699667-How-to-add-a-QR-Code-in-designs-using-OptiSigns-Designer",
-    "updated_at": "2026-09-10T21:45:48Z",
-    "hash": "ac6548f69db4a84136a68ef9e0801418",
+    "updated_at": "2026-12-15T17:57:59Z",
+    "hash": "18c1b05cde44ccf1a5cbb8ab6d62a501",
     "file": "articles/how-to-add-a-qr-code-in-designs-using-optisigns-designer.md",
-    "openai_uploaded_hash": "ac6548f69db4a84136a68ef9e0801418",
-    "openai_file_id": "file-Ex3uzJGL23R8SzZ3P1ESfm"
+    "openai_uploaded_hash": "18c1b05cde44ccf1a5cbb8ab6d62a501",
+    "openai_file_id": "file-Eyp8kTfVQvrP3skBynyAFS"
   },
   "360045121233": {
     "slug": "how-to-use-the-new-york-times-app",
@@ -1343,11 +1343,11 @@
     "slug": "how-to-change-engage-kiosk-style-preferences",
     "title": "How to Change Engage/Kiosk Style Preferences",
     "url": "https://support.optisigns.com/hc/en-us/articles/28115946505107-How-to-Change-Engage-Kiosk-Style-Preferences",
-    "updated_at": "2026-09-10T21:01:31Z",
-    "hash": "85b98f5c76ab5939ea0033ee74c6d438",
+    "updated_at": "2026-12-15T17:46:25Z",
+    "hash": "32b73c974f7df43c8215f8634ee796f3",
     "file": "articles/how-to-change-engage-kiosk-style-preferences.md",
-    "openai_uploaded_hash": "85b98f5c76ab5939ea0033ee74c6d438",
-    "openai_file_id": "file-HAfu9gJE8ckCAT4WtUJBCw"
+    "openai_uploaded_hash": "32b73c974f7df43c8215f8634ee796f3",
+    "openai_file_id": "file-1HueLJBsDygzT61zKe3Drg"
   },
   "360045120133": {
     "slug": "how-to-use-the-wall-street-journal-app",
@@ -1513,11 +1513,11 @@
     "slug": "how-to-use-scrolling-website-app",
     "title": "How to use Scrolling Website App",
     "url": "https://support.optisigns.com/hc/en-us/articles/360056356414-How-to-use-Scrolling-Website-App",
-    "updated_at": "2026-09-11T16:16:33Z",
-    "hash": "51cdab59d33abe12ea26b3d17d878f21",
+    "updated_at": "2026-12-15T21:03:10Z",
+    "hash": "a58f688b331409655e9397281105bc0c",
     "file": "articles/how-to-use-scrolling-website-app.md",
-    "openai_uploaded_hash": "51cdab59d33abe12ea26b3d17d878f21",
-    "openai_file_id": "file-LpR1FwaDgcpW16Gqs8WKF9"
+    "openai_uploaded_hash": "a58f688b331409655e9397281105bc0c",
+    "openai_file_id": "file-8GiskeBmaT6BPTEGw1oygV"
   },
   "1500001985341": {
     "slug": "how-to-use-the-local-folder-app-in-optisigns",
@@ -2683,11 +2683,11 @@
     "slug": "ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector",
     "title": "AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector",
     "url": "https://support.optisigns.com/hc/en-us/articles/57688527779219-AI-Tools-in-OptiSigns-OptiBot-AI-Designer-OptiDev-and-the-AI-Connector",
-    "updated_at": "2026-11-18T18:22:31Z",
-    "hash": "0599117fc370f0aaaafc600728aa0cb1",
+    "updated_at": "2026-12-15T17:46:47Z",
+    "hash": "cb2d16cdfcb9212538ce9724382b530f",
     "file": "articles/ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md",
-    "openai_uploaded_hash": "0599117fc370f0aaaafc600728aa0cb1",
-    "openai_file_id": "file-13vqfRMAZAPgYV1XQgF7nf"
+    "openai_uploaded_hash": "cb2d16cdfcb9212538ce9724382b530f",
+    "openai_file_id": "file-QBYaKFfMLLCtyDgMdtMcg2"
   },
   "5149077938835": {
     "slug": "how-to-use-the-advanced-website-app",
@@ -2973,11 +2973,11 @@
     "slug": "roku-troubleshooting-guide",
     "title": "Roku Troubleshooting guide",
     "url": "https://support.optisigns.com/hc/en-us/articles/28421615261971-Roku-Troubleshooting-guide",
-    "updated_at": "2026-12-10T16:36:12Z",
-    "hash": "09e4490c02239a6469275065fc3f0946",
+    "updated_at": "2026-12-14T18:23:22Z",
+    "hash": "f17765377165ef0112c6f6c9a66de7c5",
     "file": "articles/roku-troubleshooting-guide.md",
-    "openai_uploaded_hash": "09e4490c02239a6469275065fc3f0946",
-    "openai_file_id": "file-J3f5GPd8G4ZDNNBuAkQfT2"
+    "openai_uploaded_hash": "f17765377165ef0112c6f6c9a66de7c5",
+    "openai_file_id": "file-NbgosvJUt8GxC4LVsWUHSv"
   },
   "11784310183571": {
     "slug": "how-to-use-the-waitwhile-app",
@@ -2988,5 +2988,55 @@
     "file": "articles/how-to-use-the-waitwhile-app.md",
     "openai_uploaded_hash": "05fb12099dc2033afe28d2ae94972825",
     "openai_file_id": "file-KxoTELyemvKSy6VQEsRmc8"
+  },
+  "360044614514": {
+    "slug": "there-s-no-sounds-output-for-my-raspberry-pi",
+    "title": "There's no sounds output for my Raspberry Pi",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360044614514-There-s-no-sounds-output-for-my-Raspberry-Pi",
+    "updated_at": "2026-12-15T17:52:07Z",
+    "hash": "5f10826171b1d15461f71739de135c05",
+    "file": "articles/there-s-no-sounds-output-for-my-raspberry-pi.md",
+    "openai_uploaded_hash": "5f10826171b1d15461f71739de135c05",
+    "openai_file_id": "file-1yX43KC2FjtAr4G1kxhvnS"
+  },
+  "1500009382101": {
+    "slug": "install-update-optisigns-player-on-rpi-via-script",
+    "title": "Install/Update OptiSigns player on RPi via script",
+    "url": "https://support.optisigns.com/hc/en-us/articles/1500009382101-Install-Update-OptiSigns-player-on-RPi-via-script",
+    "updated_at": "2026-12-15T17:51:47Z",
+    "hash": "f4792d6ab4d419124ad7e49c68b1f6bc",
+    "file": "articles/install-update-optisigns-player-on-rpi-via-script.md",
+    "openai_uploaded_hash": "f4792d6ab4d419124ad7e49c68b1f6bc",
+    "openai_file_id": "file-45sqWShjwgygtFwfYcFyJt"
+  },
+  "360058259834": {
+    "slug": "audience-intelligence-ai-camera-faqs",
+    "title": "Audience Intelligence (AI Camera) FAQs",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360058259834-Audience-Intelligence-AI-Camera-FAQs",
+    "updated_at": "2026-12-15T17:47:09Z",
+    "hash": "7a6279d3b1c1e69b53c558d5029511bd",
+    "file": "articles/audience-intelligence-ai-camera-faqs.md",
+    "openai_uploaded_hash": "7a6279d3b1c1e69b53c558d5029511bd",
+    "openai_file_id": "file-Rt8odzgEn6WuFhRTPdzgCf"
+  },
+  "42313875427859": {
+    "slug": "brand-kit-and-enforcing-brand-guidelines",
+    "title": "Brand Kit and Enforcing Brand Guidelines",
+    "url": "https://support.optisigns.com/hc/en-us/articles/42313875427859-Brand-Kit-and-Enforcing-Brand-Guidelines",
+    "updated_at": "2026-12-15T17:20:34Z",
+    "hash": "a9bbef0fd3d5844efdd352dea351ba73",
+    "file": "articles/brand-kit-and-enforcing-brand-guidelines.md",
+    "openai_uploaded_hash": "a9bbef0fd3d5844efdd352dea351ba73",
+    "openai_file_id": "file-GkNoHNzJVzntm4KKXfWSYP"
+  },
+  "20428606424723": {
+    "slug": "how-to-use-coordinate-based-positioning-and-sizing-of-elements-in-optisigns-desi",
+    "title": "How to Use Coordinate-Based Positioning and Sizing of Elements in OptiSigns' Designer",
+    "url": "https://support.optisigns.com/hc/en-us/articles/20428606424723-How-to-Use-Coordinate-Based-Positioning-and-Sizing-of-Elements-in-OptiSigns-Designer",
+    "updated_at": "2026-12-15T17:20:08Z",
+    "hash": "a104bee6e2d999fd3e4e6cc2c3f05d49",
+    "file": "articles/how-to-use-coordinate-based-positioning-and-sizing-of-elements-in-optisigns-desi.md",
+    "openai_uploaded_hash": "a104bee6e2d999fd3e4e6cc2c3f05d49",
+    "openai_file_id": "file-Rz6AFzfbmT83GipLT9GxQw"
   }
 }
